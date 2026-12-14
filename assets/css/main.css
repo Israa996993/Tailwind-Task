@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #23A6F0;
+    --color-background: #252B42;
+    --font-sans: "Montserrat", sans-serif;
+}
+
+@utility container {
+    margin-inline: auto;
+    padding-inline: 1rem;
+    max-width: 1050px;
+}
+
+@utility nav-link {
+    @apply hover:text-primary transition hover:scale-110 inline-block;
+}
